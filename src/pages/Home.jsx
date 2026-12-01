@@ -1,4 +1,15 @@
+import { Link, useNavigate } from 'react-router-dom';
+import { useAuth } from '../context/AuthContext';
+
 function Home() {
+  const { user, isAuthenticated, logout } = useAuth();
+  const navigate = useNavigate();
+
+  function handleLogout() {
+    logout();
+    navigate('/login');
+  }
+
   return (
     <main className="home">
       <section className="hero">
@@ -17,13 +28,31 @@ function Home() {
           </p>
 
           <div className="hero-buttons">
-            <a href="/register" className="primary-btn">
-              Join Our Community
-            </a>
+            {isAuthenticated ? (
+              <>
+                <Link to="/dashboard" className="primary-btn">
+                  Go to Dashboard
+                </Link>
 
-            <a href="/login" className="secondary-btn">
-              Sign In
-            </a>
+                <button
+                  type="button"
+                  className="secondary-btn"
+                  onClick={handleLogout}
+                >
+                  Logout ({user?.fullName})
+                </button>
+              </>
+            ) : (
+              <>
+                <Link to="/register" className="primary-btn">
+                  Join Our Community
+                </Link>
+
+                <Link to="/login" className="secondary-btn">
+                  Sign In
+                </Link>
+              </>
+            )}
           </div>
         </div>
       </section>
