@@ -5,6 +5,7 @@ import Login from './pages/Login';
 import Register from './pages/Register';
 import NotFound from './pages/NotFound';
 import ProtectedRoute from './components/ProtectedRoute';
+import Feed from './pages/Feed';
 
 function App() {
   return (
@@ -25,7 +26,7 @@ function App() {
 />
 
       {/* 404 route */}
-      <Route path="*" element={<NotFound />} />
+      <Route path="/feed" element={<Feed />} />
     </Routes>
   );
 }
