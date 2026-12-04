@@ -45,8 +45,6 @@ This document recognizes the team members contributing to the development of Mta
 - Loading fresh profile data on page open, with local fallback when backend is not live.
 - Ensuring profile edits persist after page refresh.
 
-- 
-## Weekly Log — one section per member, each member edits only their own
 
 ### @Stephen-Dev254
 
