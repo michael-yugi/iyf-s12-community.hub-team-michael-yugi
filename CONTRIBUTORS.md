@@ -27,6 +27,10 @@ This document recognizes the team members contributing to the development of Mta
 - Styling pages and components.
 - Ensuring responsive design across different screen sizes.
 - Improving the overall user experience.
+## Log
+**PR opened**
+**PR reviewed**
+**Issue**
 
 ### 3. Stephen – User Profile Developer
 
