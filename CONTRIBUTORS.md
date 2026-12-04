@@ -27,6 +27,9 @@ This document recognizes the team members contributing to the development of Mta
 - Styling pages and components.
 - Ensuring responsive design across different screen sizes.
 - Improving the overall user experience.
+## Log
+**PR opened**https://github.com/michael-yugi/iyf-s12-community.hub-team-michael-yugi/pull/13
+**PR reviewed**https://github.com/michael-yugi/iyf-s12-community.hub-team-michael-yugi/pull/11
 
 ### 3. Stephen – User Profile Developer
 
@@ -36,7 +39,20 @@ This document recognizes the team members contributing to the development of Mta
 - Implementing profile viewing functionality.
 - Implementing profile editing functionality.
 - Displaying relevant user information.
-- Integrating profile components with the application.
+- Integrating prof
+- Connecting profile page to backend API (GET /users/me and PUT /users/me).
+- Loading fresh profile data on page open, with local fallback when backend is not live.
+- Ensuring profile edits persist after page refresh.
+
+- 
+## Weekly Log — one section per member, each member edits only their own
+
+### @Stephen-Dev254
+
+#### Week 12
+- **PRs I opened:** [#9 feat(profile): connect Profile UI to API with fallback](https://github.com/michael-yugi/iyf-s12-community.hub-team-michael-yugi/pull/9), [#11 fix(profile): loading state for Issue #10](https://github.com/michael-yugi/iyf-s12-community.hub-team-michael-yugi/pull/11)
+- **PRs I reviewed:** (https://github.com/michael-yugi/iyf-s12-community.hub-team-michael-yugi/pull/13)
+- **Issues I closed:** [#10 Profile: Add loading state while fetching profile](https://github.com/michael-yugi/iyf-s12-community.hub-team-michael-yugi/issues/10)
 
 ### 4. Chukwuma – Backend Authentication Developer
 
@@ -85,6 +101,13 @@ All team members are expected to:
 - Communicate progress and challenges.
 - Avoid pushing directly to the `main` branch.
 - Document their contributions in their individual portfolios.
+
+#### Week 12
+- **PRs I opened:**add... [#9 feat(profile): connect Profile UI to API with fallback](https://github.com/michael-yugi/iyf-s12-community.hub-team-michael-yugi/pull/9), [#11 fix(profile): loading state for Issue #10](https://github.com/michael-yugi/iyf-s12-community.hub-team-michael-yugi/pull/11)
+- **PRs I reviewed:**
+
+
+- **Issues I closed:** closed... [#10 Profile: Add loading state while fetching profile](https://github.com/michael-yugi/iyf-s12-community.hub-team-michael-yugi/issues/10)
 
 ## Development Workflow
 
