@@ -28,9 +28,9 @@ This document recognizes the team members contributing to the development of Mta
 - Ensuring responsive design across different screen sizes.
 - Improving the overall user experience.
 ## Log
-**PR opened**https://github.com/michael-yugi/iyf-s12-community.hub-team-michael-yugi/pull/13
-**PR reviewed**https://github.com/michael-yugi/iyf-s12-community.hub-team-michael-yugi/pull/11
-**Issue**https://github.com/michael-yugi/iyf-s12-community.hub-team-michael-yugi/issues/16
+- **PR opened**https://github.com/michael-yugi/iyf-s12-community.hub-team-michael-yugi/pull/13
+- **PR reviewed**https://github.com/michael-yugi/iyf-s12-community.hub-team-michael-yugi/pull/11
+- **Issue**https://github.com/michael-yugi/iyf-s12-community.hub-team-michael-yugi/issues/16
 
 ### 3. Stephen – User Profile Developer
 
