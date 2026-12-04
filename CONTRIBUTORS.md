@@ -38,6 +38,16 @@ This document recognizes the team members contributing to the development of Mta
 - Displaying relevant user information.
 - Integrating profile components with the application.
 
+- 
+## Weekly Log — one section per member, each member edits only their own
+
+### @Stephen-Dev254
+
+#### Week 12
+- **PRs I opened:** [#9 feat(profile): connect Profile UI to API with fallback](https://github.com/michael-yugi/iyf-s12-community.hub-team-michael-yugi/pull/9), [#11 fix(profile): loading state for Issue #10](https://github.com/michael-yugi/iyf-s12-community.hub-team-michael-yugi/pull/11)
+- **PRs I reviewed:**
+- **Issues I closed:** [#10 Profile: Add loading state while fetching profile](https://github.com/michael-yugi/iyf-s12-community.hub-team-michael-yugi/issues/10)
+
 ### 4. Chukwuma – Backend Authentication Developer
 
 **Responsibilities:**
