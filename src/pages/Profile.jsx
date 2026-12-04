@@ -41,7 +41,7 @@ function Profile() {
     loadProfile();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
-
+// Fix #10: Show loading state while fetching profile from API
   if (loading) {
     return <main className="profile-page"><p>Loading profile...</p></main>;
   }
