@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { profileApi } from '../services/api';
@@ -17,7 +17,34 @@ function Profile() {
     location: user?.location || '',
     phone: user?.phone || '',
   });
+  const [loading, setLoading] = useState(true);
 
+  // Load fresh profile from API on page open
+  useEffect(() => {
+    const loadProfile = async () => {
+      try {
+        const fresh = await profileApi.getProfile();
+        const data = fresh.user || fresh;
+        updateUser(data);
+        setForm({
+          fullName: data.fullName || '',
+          bio: data.bio || '',
+          location: data.location || '',
+          phone: data.phone || '',
+        });
+      } catch {
+        // Backend not live yet — keep local user, demo still works
+      } finally {
+        setLoading(false);
+      }
+    };
+    loadProfile();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  if (loading) {
+    return <main className="profile-page"><p>Loading profile...</p></main>;
+  }
   function getInitials(name) {
     if (!name) return 'MC';
     return name.split(' ').map((w) => w[0]).join('').slice(0, 2).toUpperCase();

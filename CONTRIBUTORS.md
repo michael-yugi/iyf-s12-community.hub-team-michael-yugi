@@ -36,7 +36,10 @@ This document recognizes the team members contributing to the development of Mta
 - Implementing profile viewing functionality.
 - Implementing profile editing functionality.
 - Displaying relevant user information.
-- Integrating profile components with the application.
+- Integrating prof
+- Connecting profile page to backend API (GET /users/me and PUT /users/me).
+- Loading fresh profile data on page open, with local fallback when backend is not live.
+- Ensuring profile edits persist after page refresh.
 
 - 
 ## Weekly Log — one section per member, each member edits only their own
