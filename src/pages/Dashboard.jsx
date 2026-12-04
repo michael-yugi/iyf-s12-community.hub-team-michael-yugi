@@ -34,6 +34,13 @@ function Dashboard() {
           <button
             type="button"
             className="primary-btn"
+            onClick={() => navigate('/profile')}>
+            View Profile
+          </button>
+
+          <button
+            type="button"
+            className="primary-btn"
             onClick={() => navigate('/')}
           >
             Back to Home
