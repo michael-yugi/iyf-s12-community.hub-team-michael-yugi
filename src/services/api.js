@@ -20,3 +20,13 @@ export const profileApi = {
   updateProfile: (updates) =>
     request('/users/me', { method: 'PUT', body: JSON.stringify(updates) }),
 };
+export const commentApi = {
+  // GET /posts/:postId/comments
+  getComments: (postId) => request(`/posts/${postId}/comments`),
+  // POST /posts/:postId/comments
+  createComment: (postId, text) =>
+    request(`/posts/${postId}/comments`, {
+      method: 'POST',
+      body: JSON.stringify({ text }),
+    }),
+};

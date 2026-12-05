@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import Comments from "../components/Comments";
 
 function CreatePost({ onPostCreated }) {
   const [title, setTitle] = useState("");
@@ -37,6 +38,7 @@ function PostCard({ post }) {
       <h3>{post.title}</h3>
       <p>{post.content}</p>
       <small>By {post.author} • {new Date(post.createdAt).toLocaleString()}</small>
+      <Comments postId={post.id} />
     </div>
   );
 }
