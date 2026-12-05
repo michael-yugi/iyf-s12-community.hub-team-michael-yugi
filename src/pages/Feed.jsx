@@ -52,8 +52,8 @@ export default function Feed() {
   }, []);
 
   return (
-    <div>
-      <h2>Community Feed</h2>
+  <div style={{ maxWidth: '700px', margin: '0 auto', padding: '20px' }}>
+    <h2>Community Feed</h2>
       <CreatePost onPostCreated={(p) => setPosts((prev) => [p, ...prev])} />
       {posts.length === 0 ? <p>No posts yet. Be the first!</p> : posts.map((post) => <PostCard key={post.id} post={post} />)}
     </div>

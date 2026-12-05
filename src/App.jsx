@@ -1,3 +1,4 @@
+import Navbar from './components/Navbar';
 import Dashboard from './pages/Dashboard';
 import { Routes, Route } from 'react-router-dom';
 import Home from './pages/Home';
@@ -10,35 +11,15 @@ import Feed from './pages/Feed';
 
 function App() {
   return (
-    <Routes>
-      {/* Public routes */}
-      <Route path="/" element={<Home />} />
-      <Route path="/login" element={<Login />} />
-      <Route path="/register" element={<Register />} />
-
-      {/* Protected routes */}
-    <Route
-  path="/dashboard"
-  element={
-    <ProtectedRoute>
-      <Dashboard />
-    </ProtectedRoute>
-  }
-/>
-
-      {/* 404 route */}
-      <Route path="/feed" element={<Feed />} />
-    </Routes>
-import Navbar from './components/Navbar';
-
-function App() {
-  return (
     <>
       <Navbar />
       <Routes>
+        {/* Public routes */}
         <Route path="/" element={<Home />} />
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
+
+        {/* Protected routes */}
         <Route
           path="/dashboard"
           element={
@@ -55,6 +36,16 @@ function App() {
             </ProtectedRoute>
           }
         />
+        <Route
+          path="/feed"
+          element={
+            <ProtectedRoute>
+              <Feed />
+            </ProtectedRoute>
+          }
+        />
+
+        {/* 404 route */}
         <Route path="*" element={<NotFound />} />
       </Routes>
     </>
