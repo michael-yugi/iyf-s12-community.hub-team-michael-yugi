@@ -118,7 +118,7 @@ npm run dev
 
 5. Open the local URL provided by Vite in your browser.
    
-   ` https://mtaaconnect-live.vercel.app/`
+   ` https://iyf-s12-community-hub-team-michael.vercel.app/`
 
 ## Team Collaboration
 
