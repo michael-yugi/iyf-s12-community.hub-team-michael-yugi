@@ -11,8 +11,9 @@ function Navbar() {
           <Link to="/">Home</Link>
           {isAuthenticated ? (
             <>
-              <Link to="/dashboard">Dashboard</Link>
-              <Link to="/profile">Profile</Link>
+             <Link to="/dashboard">Dashboard</Link>
+<Link to="/feed">Feed</Link>
+<Link to="/profile">Profile</Link>
               <span>Hi, {user?.fullName || 'Member'}</span>
               <button type="button" className="secondary-btn" onClick={logout}>Logout</button>
             </>

@@ -1,3 +1,4 @@
+import './Comments.css';
 import { useState, useEffect } from 'react';
 import { useAuth } from '../context/AuthContext';
 import { commentApi } from '../services/api';
@@ -37,11 +38,13 @@ export default function Comments({ postId }) {
     try {
       const saved = await commentApi.createComment(postId, text.trim());
       setComments((prev) => [...prev, saved.comment || saved || newComment]);
-    } catch {
-      const updated = [...comments, newComment];
-      setComments(updated);
-      localStorage.setItem(`comments-${postId}`, JSON.stringify(updated));
-    }
+   } catch {
+  setComments((prev) => {
+    const updated = [...prev, newComment];
+    localStorage.setItem(`comments-${postId}`, JSON.stringify(updated));
+    return updated;
+  });
+}
     setText('');
   }
 
