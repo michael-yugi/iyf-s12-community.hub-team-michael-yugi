@@ -16,7 +16,7 @@ The platform provides a digital space where community members can register, crea
 |---|---|
 | Live frontend | https://iyf-s12-community-hub-team-michael.vercel.app |
 | GitHub repository | https://github.com/michael-yugi/iyf-s12-community.hub-team-michael-yugi |
-| Backend API | Under development |
+| Backend API | Under development |https://iyf-s12-community-hub-team-michael-yugi-2.onrender.com/
 | API health check | Not yet deployed |
 
 ---
